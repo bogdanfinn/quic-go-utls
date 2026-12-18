@@ -3,8 +3,8 @@ module github.com/bogdanfinn/quic-go-utls
 go 1.27
 
 require (
-	github.com/bogdanfinn/fhttp v0.7.3
-	github.com/bogdanfinn/utls v1.8.2-barnius
+	github.com/bogdanfinn/fhttp v0.7.4
+	github.com/bogdanfinn/utls v1.8.3-barnius
 	github.com/quic-go/qpack v0.6.0
 	github.com/stretchr/testify v1.11.1
 	go.uber.org/mock v0.5.2
