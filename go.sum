@@ -1,7 +1,7 @@
 github.com/andybalholm/brotli v1.2.0 h1:ukwgCxwYrmACq68yiUqwIWnGY0cTPox/M94sVwToPjQ=
 github.com/andybalholm/brotli v1.2.0/go.mod h1:rzTDkvFWvIrjDXZHkuS16NPggd91W3kUSvPlQ1pLaKY=
-github.com/bogdanfinn/fhttp v0.7.4 h1:MAYgmLH4VZ8nDCZ2npnv6IDgzgHUzVTCwrwhFsCLOvQ=
-github.com/bogdanfinn/fhttp v0.7.4/go.mod h1:PPOnGCwwiVKFpRebtiFWsdjX2nrEoYkTtqhoetmskxQ=
+github.com/bogdanfinn/fhttp v0.7.5 h1:PjuKVixoUzDEXAPv/VzaPuttR8M+ATotUXRpVxcZG1g=
+github.com/bogdanfinn/fhttp v0.7.5/go.mod h1:PPOnGCwwiVKFpRebtiFWsdjX2nrEoYkTtqhoetmskxQ=
 github.com/bogdanfinn/utls v1.8.3-barnius h1:u4L/6Y7b8L60/I8sfs5fhFrn/frSljFPLXb0T6hPNts=
 github.com/bogdanfinn/utls v1.8.3-barnius/go.mod h1:piJQqN3RvYCC1Bvh5kqhaAhJ+DC1i7PRJDfPKiZsiF8=
 github.com/creack/pty v1.1.9/go.mod h1:oKZEueFk5CKHvIhNR5MUki03XCEU+Q6VDXinZuGJ33E=
